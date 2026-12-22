@@ -1,0 +1,6 @@
+{
+  "name": "DIEUDONNE",
+  "description": "DIEUDONNE is a modern all-in-one social media super app uniting Video, Shorts, Social, and real-time Chat under one secure Firebase account.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
